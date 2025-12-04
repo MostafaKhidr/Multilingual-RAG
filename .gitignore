@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+# Virtual Environments
+.env
+.venv/
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+
+
+# Project-specific: Data & Databases
+data/*.csv
+data/*.json
+data/*.jsonl
+*.db
+*.sqlite
+*.sqlite3
+dump.rdb
+*.rdb
+
+# Project-specific: FAISS Indices
+faiss_index/
+*.faiss
+*.pkl
+*.index
+
+# Project-specific: Metrics & Logs
+metrics/
+*.jsonl
+logs/
+*.log
+
+# Project-specific: Storage
+storage/
+audio/
+tts/
+
+.env

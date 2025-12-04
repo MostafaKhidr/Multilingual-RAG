@@ -1,0 +1,70 @@
+# Core ML & NLP
+torch==2.9.1
+transformers==4.57.3
+sentence-transformers==5.1.2
+tiktoken==0.12.0
+tokenizers==0.22.1
+
+# Vector Store & Search
+faiss-cpu==1.13.0
+rank-bm25==0.2.2
+
+# LangChain & LangGraph
+langchain==1.1.0
+langchain-core==1.1.0
+langchain-community==0.4.1
+langchain-cohere==0.5.0
+langchain-groq==1.1.0
+langchain-huggingface==1.1.0
+langchain-openai==1.1.0
+langchain-text-splitters==1.0.0
+langgraph==1.0.4
+langgraph-checkpoint==3.0.1
+langsmith==0.4.53
+
+# API Clients
+cohere==5.20.0
+groq==0.37.0
+openai==2.8.1
+elevenlabs==2.25.0
+
+# Web Framework
+fastapi==0.123.8
+uvicorn==0.38.0
+starlette==0.50.0
+pydantic==2.12.5
+pydantic-settings==2.12.0
+
+# Database & Cache
+sqlalchemy==2.0.44
+redis==7.1.0
+
+# Data Processing
+pandas==2.3.3
+numpy==2.3.5
+scikit-learn==1.7.2
+scipy==1.16.3
+
+# Embeddings & HuggingFace
+huggingface-hub==0.36.0
+safetensors==0.7.0
+
+# Utilities
+python-dotenv==1.2.1
+requests==2.32.5
+tqdm==4.67.1
+pyyaml==6.0.3
+tenacity==9.1.2
+
+# Language Detection
+langdetect==1.0.9
+
+# Visualization
+matplotlib==3.10.7
+seaborn==0.13.2
+
+# Dataset
+kagglehub==0.3.13
+
+#Tts
+elevenlabs==2.25.0
